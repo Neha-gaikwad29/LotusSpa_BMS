@@ -1,0 +1,267 @@
+
+/* BOOKING PAGE */
+
+.booking-page {
+  min-height: 100vh;
+  background: #f8f5fc;
+  padding-bottom: 70px;
+  font-family: "Times New Roman", serif;
+  color: #292044;
+}
+
+/* HEADER */
+
+.booking-header {
+  background: #17142f;
+  color: #ffffff;
+  text-align: center;
+  padding: 35px 20px;
+}
+
+.booking-header h1 {
+  font-size: 36px;
+  letter-spacing: 2px;
+  margin: 0 0 8px;
+}
+
+.booking-header p {
+  font-size: 17px;
+  margin: 0 0 15px;
+  color: #e3d5f2;
+}
+
+.booking-header a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 15px;
+}
+
+.booking-header a:hover {
+  color: #d9b9f2;
+}
+
+/* BOOKING CONTAINER */
+
+.booking-container {
+  width: 90%;
+  max-width: 650px;
+  margin: 55px auto;
+  padding: 40px 45px;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 8px 30px rgba(54, 31, 83, 0.10);
+  box-sizing: border-box;
+}
+
+.booking-subtitle {
+  color: #8050a5;
+  font-size: 14px;
+  font-weight: bold;
+  letter-spacing: 3px;
+  text-align: center;
+  margin: 0 0 12px;
+}
+
+.booking-container h2 {
+  text-align: center;
+  font-size: 32px;
+  color: #482568;
+  margin: 0 0 12px;
+}
+
+.booking-description {
+  text-align: center;
+  color: #796b85;
+  font-size: 16px;
+  margin-bottom: 30px;
+}
+
+/* BOOKING FORM */
+
+.booking-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.booking-form label {
+  font-size: 16px;
+  font-weight: bold;
+  color: #49335f;
+  margin-top: 8px;
+}
+
+.booking-form input,
+.booking-form select {
+  width: 100%;
+  padding: 13px 14px;
+  border: 1px solid #d9cce6;
+  border-radius: 7px;
+  background: #ffffff;
+  color: #30233f;
+  font-size: 15px;
+  outline: none;
+  box-sizing: border-box;
+}
+
+.booking-form input:focus,
+.booking-form select:focus {
+  border-color: #8050a5;
+  box-shadow: 0 0 0 3px rgba(128, 80, 165, 0.12);
+}
+
+.booking-form button {
+  width: 100%;
+  margin-top: 22px;
+  padding: 15px;
+  border: none;
+  border-radius: 7px;
+  background: #75469c;
+  color: #ffffff;
+  font-size: 17px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.booking-form button:hover {
+  background: #482568;
+}
+
+/* LOGIN POPUP */
+
+.booking-popup-overlay {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(23, 20, 47, 0.75);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  z-index: 99999;
+  box-sizing: border-box;
+}
+
+.booking-login-popup {
+  position: relative;
+  width: 100%;
+  max-width: 420px;
+  padding: 40px 30px 30px;
+  background: #ffffff;
+  border-radius: 18px;
+  text-align: center;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+  box-sizing: border-box;
+  animation: bookingPopupShow 0.25s ease;
+}
+
+.booking-popup-close {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  border: none;
+  background: transparent;
+  color: #756987;
+  cursor: pointer;
+}
+
+.booking-popup-icon {
+  width: 70px;
+  height: 70px;
+  margin: 0 auto 18px;
+  border-radius: 50%;
+  background: #f0e5fa;
+  color: #75469c;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.booking-login-popup h2 {
+  color: #482568;
+  font-size: 27px;
+  margin: 0 0 12px;
+}
+
+.booking-login-popup p {
+  color: #79658d;
+  line-height: 1.7;
+  margin: 0 0 25px;
+}
+
+.booking-popup-login,
+.booking-popup-register {
+  display: block;
+  width: 100%;
+  padding: 13px;
+  margin-top: 12px;
+  border-radius: 7px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.booking-popup-login {
+  background: #75469c;
+  color: white;
+  border: 1px solid #75469c;
+}
+
+.booking-popup-login:hover {
+  background: #482568;
+}
+
+.booking-popup-register {
+  background: white;
+  color: #75469c;
+  border: 1px solid #75469c;
+}
+
+.booking-popup-register:hover {
+  background: #f5effa;
+}
+
+.booking-popup-cancel {
+  margin-top: 18px;
+  background: transparent;
+  border: none;
+  color: #79658d;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+@keyframes bookingPopupShow {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+  .booking-container {
+    width: 92%;
+    padding: 30px 20px;
+    margin: 30px auto;
+  }
+
+  .booking-container h2 {
+    font-size: 26px;
+  }
+
+  .booking-header h1 {
+    font-size: 29px;
+  }
+
+  .booking-login-popup {
+    padding: 40px 22px 25px;
+  }
+}

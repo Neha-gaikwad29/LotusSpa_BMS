@@ -1,0 +1,375 @@
+
+/* ==============================
+   NAVIGATION BAR
+================================ */
+
+.navbar {
+  width: 100%;
+  min-height: 76px;
+  padding: 10px 3%;
+  display: flex;
+  align-items: center;
+  background: #17152f;
+  color: #ffffff;
+  box-sizing: border-box;
+  position: relative;
+  z-index: 1000;
+}
+
+/* ==============================
+   LOTUS SPA LOGO
+================================ */
+
+.navbar > .navbar-logo {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  flex: 0 0 330px;
+  color: #ffffff;
+  text-decoration: none;
+  min-width: 0;
+}
+
+.lotus-logo {
+  width: 62px;
+  height: 55px;
+  flex-shrink: 0;
+  color: #d9b5f5;
+}
+
+.logo-text strong {
+  display: block;
+  font-family: Georgia, serif;
+  font-size: 21px;
+  font-weight: bold;
+  white-space: nowrap;
+  color: #ffffff;
+}
+
+.logo-text small {
+  display: block;
+  font-size: 10px;
+  letter-spacing: 0.5px;
+  color: #d9b5f5;
+  margin-top: 5px;
+  white-space: nowrap;
+}
+
+/* ==============================
+   NAVIGATION LINKS
+================================ */
+
+.navbar > .nav-links {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: clamp(10px, 1.3vw, 20px);
+  white-space: nowrap;
+  margin-left: 45px;
+  flex: 1;
+}
+
+.navbar > .nav-links a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 500;
+  padding: 11px 9px;
+  border-radius: 25px;
+  transition: all 0.3s ease;
+}
+
+.navbar > .nav-links a:hover {
+  color: #d9b5f5;
+}
+
+.navbar > .nav-links a.active {
+  background: #8950c8;
+  color: #ffffff;
+}
+
+/* ==============================
+   LOGIN / SIGN UP BUTTON
+================================ */
+
+.navbar > .nav-login {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 12px 14px;
+  background: #8950c8;
+  color: #ffffff;
+  border-radius: 25px;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+  flex-shrink: 0;
+  margin-left: 15px;
+  transition: all 0.3s ease;
+}
+
+.nav-login:hover {
+  background: #a66cdd;
+  transform: translateY(-2px);
+}
+
+/* ==============================
+   TABLET RESPONSIVE
+================================ */
+
+@media (max-width: 1050px) {
+  .navbar {
+    padding: 10px 2%;
+  }
+
+  .navbar > .navbar-logo {
+    flex-basis: 230px;
+    gap: 14px;
+  }
+
+  .lotus-logo {
+    width: 48px;
+  }
+
+  .logo-text strong {
+    font-size: 17px;
+  }
+
+  .logo-text small {
+    font-size: 8px;
+  }
+
+  .navbar > .nav-links {
+    margin-left: 20px;
+    gap: 5px;
+  }
+
+  .navbar > .nav-links a {
+    font-size: 11px;
+    padding: 9px 5px;
+    gap: 4px;
+  }
+
+  .navbar > .nav-links a svg {
+    width: 14px;
+    height: 14px;
+  }
+
+  .navbar > .nav-login {
+    font-size: 11px;
+    padding: 11px 9px;
+    margin-left: 8px;
+  }
+}
+
+/* ==============================
+   MOBILE RESPONSIVE
+================================ */
+
+@media (max-width: 700px) {
+  .navbar {
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 12px 5%;
+  }
+
+  .navbar > .navbar-logo {
+    flex: 1;
+    gap: 14px;
+  }
+
+  .navbar > .nav-login {
+    margin-left: 0;
+  }
+
+  .navbar > .nav-links {
+    width: 100%;
+    flex: auto;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 5px;
+    margin-left: 0;
+  }
+
+  .navbar > .nav-links a {
+    font-size: 11px;
+  }
+}
+
+/* ==============================
+   USER PROFILE AND LOGOUT
+================================ */
+
+.nav-user-section {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-left: 15px;
+  flex-shrink: 0;
+}
+
+.nav-profile {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 11px 12px;
+  color: #ffffff;
+  background: #33244d;
+  border: 1px solid #8950c8;
+  border-radius: 25px;
+  font-size: 12px;
+  font-weight: 600;
+  max-width: 155px;
+}
+
+.nav-profile span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.nav-logout {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 12px 14px;
+  background: #8950c8;
+  color: #ffffff;
+  border: none;
+  border-radius: 25px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.3s ease;
+}
+
+.nav-logout:hover {
+  background: #a66cdd;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 1050px) {
+  .nav-user-section {
+    gap: 5px;
+    margin-left: 8px;
+  }
+
+  .nav-profile {
+    font-size: 10px;
+    padding: 10px 8px;
+    max-width: 100px;
+  }
+
+  .nav-logout {
+    font-size: 10px;
+    padding: 10px 8px;
+  }
+}
+
+@media (max-width: 700px) {
+  .nav-user-section {
+    margin-left: 0;
+  }
+}
+
+/* PROFILE DROPDOWN */
+
+.nav-user-section {
+  position: relative;
+  margin-left: 12px;
+  flex-shrink: 0;
+}
+
+.nav-profile {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 12px 14px;
+  background: #33244d;
+  color: white;
+  border: 1px solid #8950c8;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.profile-dropdown {
+  position: absolute;
+  top: 48px;
+  right: 0;
+  width: 240px;
+  padding: 15px;
+  background: white;
+  color: #292044;
+  border-radius: 12px;
+  box-shadow: 0 5px 25px rgba(0,0,0,.2);
+  z-index: 2000;
+}
+
+.profile-dropdown-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #eee;
+  overflow-wrap: anywhere;
+}
+
+.profile-dropdown-heading strong,
+.profile-dropdown-heading small {
+  display: block;
+}
+
+.profile-dropdown-heading small {
+  margin-top: 5px;
+  color: #806b91;
+  font-size: 11px;
+}
+
+.profile-dropdown a,
+.profile-dropdown button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  padding: 12px 5px;
+  background: transparent;
+  border: none;
+  color: #482568;
+  text-decoration: none;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.nav-logout {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin-left: 10px;
+  padding: 12px 14px;
+  background: #8950c8;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.nav-logout:hover {
+  background: #a66cdd;
+}
+
+@media (max-width: 700px) {
+  .nav-user-section {
+    margin-left: 0;
+  }
+}

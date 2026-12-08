@@ -1,0 +1,211 @@
+
+.register-page {
+  min-height: 100vh;
+  padding: 50px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #eee4fa, #d9c5ef, #f5edfc);
+}
+
+.register-container {
+  width: 100%;
+  max-width: 540px;
+  padding: 40px;
+  background: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 12px 40px rgba(55, 30, 85, 0.15);
+}
+
+.register-heading {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.register-heading h1 {
+  color: #38204f;
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.register-heading p {
+  color: #81748e;
+  font-size: 14px;
+}
+
+.register-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.register-container label {
+  color: #49315e;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.register-container input {
+  width: 100%;
+  padding: 13px 14px;
+  border: 1px solid #ded1eb;
+  border-radius: 9px;
+  outline: none;
+  font-size: 14px;
+  color: #38204f;
+  background: #fcfaff;
+  box-sizing: border-box;
+}
+
+.register-container input:focus {
+  border-color: #8950c8;
+  box-shadow: 0 0 0 3px rgba(137, 80, 200, 0.1);
+}
+
+.register-password {
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+.register-password input {
+  padding-right: 48px;
+}
+
+.register-password button {
+  position: absolute;
+  right: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  background: transparent;
+  color: #8950c8;
+  cursor: pointer;
+}
+
+.register-password button svg {
+  width: 19px;
+  height: 19px;
+}
+
+.avatar-heading {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  margin-top: 12px;
+}
+
+.avatar-heading span {
+  color: #94879e;
+  font-size: 12px;
+}
+
+.avatar-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+  margin: 12px 0 20px;
+}
+
+.avatar-option {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1;
+  padding: 5px;
+  border: 2px solid #eadff4;
+  border-radius: 50%;
+  background: #f8f2fd;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.avatar-option:hover {
+  transform: translateY(-3px);
+  border-color: #ad83d3;
+}
+
+.avatar-option.selected {
+  border: 3px solid #8950c8;
+  background: #eee1fa;
+  box-shadow: 0 0 0 3px #eadcf8;
+}
+
+.avatar-option img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.avatar-check {
+  position: absolute;
+  right: -3px;
+  top: -3px;
+  width: 21px;
+  height: 21px;
+  color: #ffffff;
+  fill: #8950c8;
+}
+
+.register-submit {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 9px;
+  background: #8950c8;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.register-submit:hover {
+  background: #7040a8;
+}
+
+.register-submit:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.register-login {
+  margin-top: 24px;
+  text-align: center;
+  color: #81748e;
+  font-size: 14px;
+}
+
+.register-login a,
+.register-home {
+  color: #8950c8;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.register-login a:hover,
+.register-home:hover {
+  text-decoration: underline;
+}
+
+.register-home {
+  display: block;
+  text-align: center;
+  margin-top: 16px;
+  font-size: 14px;
+}
+
+@media (max-width: 500px) {
+  .register-container {
+    padding: 28px 20px;
+  }
+
+  .register-heading h1 {
+    font-size: 25px;
+  }
+
+  .avatar-grid {
+    gap: 10px;
+  }
+}

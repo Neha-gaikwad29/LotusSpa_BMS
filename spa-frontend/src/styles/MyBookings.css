@@ -1,0 +1,223 @@
+
+.my-bookings-page {
+  font-family: "Times New Roman", serif;
+  color: #39245f;
+  background: #f2ecf8;
+  min-height: 100vh;
+}
+
+/* Page Banner */
+.my-bookings-banner {
+  text-align: center;
+  padding: 65px 20px;
+  background: linear-gradient(135deg, #eee4fa, #d9c5ed);
+}
+
+.my-bookings-banner p:first-child {
+  color: #76509c;
+  font-weight: bold;
+  letter-spacing: 2px;
+  font-size: 14px;
+}
+
+.my-bookings-banner h1 {
+  font-size: 42px;
+  margin: 15px 0;
+  color: #482568;
+}
+
+.my-bookings-banner p {
+  font-size: 18px;
+  color: #79658d;
+}
+
+/* Main Container */
+.my-bookings-container {
+  max-width: 1000px;
+  margin: auto;
+  padding: 60px 25px 80px;
+  min-height: 350px;
+}
+
+.my-bookings-heading {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.my-bookings-heading h2 {
+  font-size: 32px;
+  margin-bottom: 10px;
+  color: #482568;
+}
+
+.my-bookings-heading p {
+  color: #79658d;
+  font-size: 17px;
+}
+
+/* Booking List */
+.my-bookings-list {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+/* Appointment Card */
+.my-booking-card {
+  background: #ffffff;
+  border: 1px solid #dcc9eb;
+  padding: 28px;
+  border-radius: 14px;
+  box-shadow: 0 5px 18px rgba(72, 37, 104, 0.07);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.my-booking-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 22px rgba(72, 37, 104, 0.12);
+}
+
+/* Appointment Heading */
+.booking-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid #e9ddf1;
+}
+
+.booking-card-header h3 {
+  font-size: 21px;
+  color: #482568;
+  margin: 0;
+}
+
+/* Booking Status */
+.booking-status {
+  display: inline-block;
+  padding: 7px 16px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: bold;
+  text-transform: capitalize;
+}
+
+.booking-status.pending {
+  background: #fff0d6;
+  color: #946000;
+}
+
+.booking-status.confirmed {
+  background: #e4f4e9;
+  color: #267343;
+}
+
+.booking-status.cancelled {
+  background: #fce6e9;
+  color: #b33348;
+}
+
+/* Appointment Details */
+.booking-details {
+  padding-top: 15px;
+}
+
+.booking-details p {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 14px 0;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.booking-details strong {
+  color: #482568;
+  min-width: 105px;
+}
+
+.booking-details span {
+  color: #625a6e;
+}
+
+/* Empty Booking State */
+.no-bookings-card {
+  max-width: 650px;
+  margin: auto;
+  padding: 45px 25px;
+  text-align: center;
+  background: #ffffff;
+  border: 1px solid #dcc9eb;
+  border-radius: 14px;
+  box-shadow: 0 5px 20px rgba(72, 37, 104, 0.08);
+}
+
+.no-bookings-icon {
+  color: #8755bd;
+  margin-bottom: 15px;
+}
+
+.no-bookings-card h2 {
+  font-size: 28px;
+  color: #482568;
+}
+
+.no-bookings-card p {
+  color: #79658d;
+  line-height: 1.7;
+  font-size: 16px;
+}
+
+.no-bookings-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 20px;
+  padding: 13px 22px;
+  background: #75469c;
+  color: white;
+  text-decoration: none;
+  border-radius: 7px;
+  transition: background 0.2s ease;
+}
+
+.no-bookings-btn:hover {
+  background: #482568;
+}
+
+/* Responsive Design */
+@media (max-width: 650px) {
+  .my-bookings-banner {
+    padding: 45px 15px;
+  }
+
+  .my-bookings-banner h1 {
+    font-size: 32px;
+  }
+
+  .my-bookings-container {
+    padding: 40px 18px 60px;
+  }
+
+  .my-bookings-heading h2 {
+    font-size: 27px;
+  }
+
+  .my-booking-card {
+    padding: 20px;
+  }
+
+  .booking-card-header h3 {
+    font-size: 19px;
+  }
+
+  .booking-details p {
+    font-size: 15px;
+  }
+
+  .booking-details strong {
+    min-width: 95px;
+  }
+}

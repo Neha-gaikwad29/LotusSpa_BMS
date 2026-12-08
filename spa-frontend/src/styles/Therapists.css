@@ -1,0 +1,240 @@
+
+.therapists-page {
+  font-family: "Times New Roman", serif;
+  color: #242044;
+  background: #fff;
+}
+
+.therapists-navbar {
+  background: #17142f;
+  padding: 18px 5%;
+}
+
+.therapists-nav-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.therapists-logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #d9b8ff;
+  text-decoration: none;
+}
+
+.therapists-logo h2 {
+  margin: 0;
+  font-size: 25px;
+}
+
+.therapists-logo span {
+  font-size: 12px;
+  color: #eee5ff;
+}
+
+.therapists-nav-links {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  flex-wrap: wrap;
+}
+
+.therapists-nav-links a {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+}
+
+.therapists-nav-links a:hover,
+.therapists-nav-links .active {
+  color: #cda5ff;
+}
+
+.therapists-nav-links .therapists-login-btn {
+  background: #9865d5;
+  padding: 11px 18px;
+  border-radius: 6px;
+}
+
+.therapists-banner {
+  text-align: center;
+  padding: 75px 20px;
+  background: linear-gradient(135deg, #eee4fa, #d6c0f1);
+}
+
+.therapists-banner p:first-child,
+.therapists-section-heading span {
+  color: #8755bd;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.therapists-banner h1 {
+  font-size: 42px;
+  margin: 15px 0;
+  color: #211b42;
+}
+
+.therapists-banner p {
+  font-size: 18px;
+}
+
+.therapists-list-section {
+  padding: 65px 7%;
+}
+
+.therapists-section-heading {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.therapists-section-heading h2 {
+  font-size: 34px;
+  margin: 12px 0;
+}
+
+.therapists-section-heading p {
+  color: #777;
+  font-size: 17px;
+}
+
+.therapists-cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 28px;
+}
+
+.therapist-profile-card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 5px 22px rgba(39, 24, 65, 0.12);
+  transition: transform 0.3s;
+}
+
+.therapist-profile-card:hover {
+  transform: translateY(-7px);
+}
+
+.therapist-profile-image {
+  height: 280px;
+  background: #e9dcf8;
+}
+
+.therapist-profile-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.therapist-profile-info {
+  padding: 24px;
+}
+
+.therapist-rating {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #9865d5;
+  font-size: 14px;
+}
+
+.therapist-profile-info h3 {
+  font-size: 25px;
+  margin: 14px 0 5px;
+}
+
+.therapist-role {
+  color: #9561c8;
+  font-weight: bold;
+  margin: 0;
+}
+
+.therapist-description {
+  color: #777;
+  line-height: 1.6;
+  min-height: 50px;
+}
+
+.therapist-experience {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #66527e;
+  margin: 18px 0;
+}
+
+.therapist-book-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  background: #8755bd;
+  color: white;
+  text-decoration: none;
+  padding: 13px;
+  border-radius: 6px;
+}
+
+.therapist-book-btn:hover {
+  background: #211b42;
+}
+
+.therapists-cta {
+  text-align: center;
+  padding: 55px 20px;
+  background: #eee4fa;
+}
+
+.therapists-cta h2 {
+  font-size: 32px;
+}
+
+.therapists-cta p {
+  font-size: 17px;
+}
+
+.therapists-cta a {
+  display: inline-block;
+  margin-top: 15px;
+  background: #8755bd;
+  color: white;
+  padding: 13px 25px;
+  text-decoration: none;
+  border-radius: 6px;
+}
+
+.therapists-footer {
+  background: #17142f;
+  color: white;
+  text-align: center;
+  padding: 30px 15px;
+}
+
+.therapists-footer h2 {
+  color: #d9b8ff;
+}
+
+@media (max-width: 900px) {
+  .therapists-cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .therapists-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .therapists-banner h1 {
+    font-size: 30px;
+  }
+
+  .therapists-nav-links {
+    gap: 12px;
+  }
+}

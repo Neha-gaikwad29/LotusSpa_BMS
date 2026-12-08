@@ -1,0 +1,338 @@
+
+/* GENERAL STYLING */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", Arial, sans-serif;
+  background-color: #ffffff;
+}
+
+.app {
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* HERO SECTION */
+
+.hero {
+  min-height: 600px;
+  display: flex;
+  align-items: center;
+  padding: 70px 8%;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(23, 21, 47, 0.88),
+      rgba(23, 21, 47, 0.25)
+    ),
+    url("/images/hero-spa.jpg");
+
+  background-size: cover;
+  background-position: center;
+  color: white;
+}
+
+.hero-content {
+  max-width: 600px;
+}
+
+.hero-subtitle {
+  color: #e0baf7;
+  font-size: 14px;
+  letter-spacing: 4px;
+  margin-bottom: 20px;
+}
+
+.hero h1 {
+  font-family: Georgia, serif;
+  font-size: 64px;
+  line-height: 1.15;
+  margin-bottom: 22px;
+}
+
+.hero-description {
+  font-size: 17px;
+  line-height: 1.8;
+  color: #f0eaf5;
+  margin-bottom: 32px;
+}
+
+.hero-button {
+  display: inline-block;
+  padding: 15px 30px;
+  background-color: #c49add;
+  color: #17152f;
+  text-decoration: none;
+  border-radius: 4px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.hero-button:hover {
+  background-color: #e0baf7;
+}
+
+/* COMMON SECTION HEADING */
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.section-heading > p {
+  color: #a77ac5;
+  font-size: 12px;
+  letter-spacing: 3px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.section-heading h2 {
+  color: #211d3d;
+  font-family: Georgia, serif;
+  font-size: 38px;
+  margin-bottom: 15px;
+}
+
+.section-heading span {
+  color: #777184;
+  font-size: 15px;
+}
+
+/* TREATMENTS SECTION */
+
+.treatments-section {
+  padding: 80px 7%;
+  background-color: #faf7fc;
+}
+
+.treatment-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+
+.treatment-card {
+  background-color: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 5px 20px rgba(35, 25, 55, 0.08);
+  transition: transform 0.3s ease;
+}
+
+.treatment-card:hover {
+  transform: translateY(-7px);
+}
+
+.treatment-card img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  display: block;
+}
+
+.treatment-info {
+  padding: 22px;
+}
+
+.treatment-info h3 {
+  color: #211d3d;
+  font-family: Georgia, serif;
+  font-size: 21px;
+  margin-bottom: 12px;
+}
+
+.treatment-info p {
+  color: #777184;
+  font-size: 13px;
+  line-height: 1.7;
+  min-height: 65px;
+}
+
+.treatment-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 20px;
+}
+
+.treatment-bottom strong {
+  color: #9366b2;
+  font-size: 17px;
+}
+
+.treatment-bottom a {
+  color: #211d3d;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.treatment-bottom a:hover {
+  color: #a77ac5;
+}
+
+/* THERAPISTS SECTION */
+
+.therapists-section {
+  padding: 80px 7%;
+  background-color: #ffffff;
+}
+
+.therapist-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  max-width: 1050px;
+  margin: 0 auto;
+}
+
+.therapist-card {
+  background-color: #faf7fc;
+  border-radius: 8px;
+  overflow: hidden;
+  text-align: center;
+  box-shadow: 0 5px 20px rgba(35, 25, 55, 0.08);
+  transition: transform 0.3s ease;
+}
+
+.therapist-card:hover {
+  transform: translateY(-7px);
+}
+
+.therapist-card img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+  display: block;
+}
+
+.therapist-info {
+  padding: 22px;
+}
+
+.therapist-info h3 {
+  font-family: Georgia, serif;
+  font-size: 22px;
+  color: #211d3d;
+  margin-bottom: 10px;
+}
+
+.therapist-info p {
+  color: #9366b2;
+  font-size: 14px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 1000px) {
+  .treatment-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .hero {
+    min-height: 500px;
+    padding: 50px 7%;
+  }
+
+  .hero h1 {
+    font-size: 42px;
+  }
+
+  .therapist-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 550px) {
+  .treatment-grid,
+  .therapist-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .section-heading h2 {
+    font-size: 29px;
+  }
+}
+
+/* ABOUT SECTION */
+
+.about-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+  padding: 90px 8%;
+  background-color: #f7f1fa;
+}
+
+.about-image img {
+  width: 100%;
+  height: 420px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.about-content {
+  max-width: 520px;
+}
+
+.about-subtitle {
+  color: #a77ac5;
+  font-size: 13px;
+  letter-spacing: 3px;
+  font-weight: 600;
+  margin-bottom: 18px;
+}
+
+.about-content h2 {
+  color: #211d3d;
+  font-family: Georgia, serif;
+  font-size: 40px;
+  line-height: 1.3;
+  margin-bottom: 22px;
+}
+
+.about-content > p:not(.about-subtitle) {
+  color: #777184;
+  font-size: 15px;
+  line-height: 1.9;
+  margin-bottom: 16px;
+}
+
+.about-button {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 14px 28px;
+  background-color: #211d3d;
+  color: white;
+  text-decoration: none;
+  border-radius: 4px;
+}
+
+.about-button:hover {
+  background-color: #9366b2;
+}
+
+@media (max-width: 768px) {
+  .about-section {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    padding: 60px 7%;
+  }
+
+  .about-image img {
+    height: 300px;
+  }
+
+  .about-content h2 {
+    font-size: 32px;
+  }
+}

@@ -1,0 +1,148 @@
+.admin-dashboard {
+  min-height: 100vh;
+  padding: 50px 7%;
+  background: #f7f3fc;
+  color: #25203b;
+}
+
+.admin-header {
+  background: #211638;
+  color: white;
+  padding: 40px;
+  border-radius: 16px;
+  margin-bottom: 30px;
+}
+
+.admin-header p {
+  color: #d7b9f5;
+  letter-spacing: 2px;
+  font-size: 13px;
+}
+
+.admin-header h1 {
+  font-size: 32px;
+  margin: 12px 0;
+}
+
+.admin-header span {
+  color: #e1d8ed;
+}
+
+.admin-message-summary {
+  background: white;
+  padding: 24px;
+  border-radius: 14px;
+  margin-bottom: 35px;
+  border-left: 5px solid #9162bb;
+  box-shadow: 0 4px 15px rgba(40, 20, 65, 0.06);
+}
+
+.admin-message-summary h3 {
+  color: #665579;
+  font-size: 16px;
+}
+
+.admin-message-summary h2 {
+  color: #58347d;
+  font-size: 32px;
+  margin-top: 8px;
+}
+
+.admin-messages-section {
+  background: white;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 4px 15px rgba(40, 20, 65, 0.06);
+}
+
+.admin-messages-section > h2 {
+  color: #39234f;
+  margin-bottom: 25px;
+}
+
+.admin-message-card {
+  padding: 22px;
+  margin-bottom: 18px;
+  border: 1px solid #e8def1;
+  border-radius: 12px;
+  background: #fdfbff;
+}
+
+.admin-message-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+
+.admin-message-top h3 {
+  color: #58347d;
+  font-size: 19px;
+}
+
+.admin-message-top span {
+  color: #82758f;
+  font-size: 12px;
+}
+
+.admin-message-card p {
+  margin: 10px 0;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+.admin-message-text {
+  color: #51475d;
+}
+
+.admin-see-more,
+.admin-view-all {
+  background: #70469a;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 7px;
+  cursor: pointer;
+  margin-top: 10px;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.admin-see-more:hover,
+.admin-view-all:hover {
+  background: #39234f;
+}
+
+.admin-view-all {
+  display: block;
+  margin: 25px auto 0;
+  padding: 12px 28px;
+}
+
+.admin-error {
+  color: #c0392b;
+}
+
+@media (max-width: 600px) {
+  .admin-dashboard {
+    padding: 25px 5%;
+  }
+
+  .admin-header {
+    padding: 25px;
+  }
+
+  .admin-header h1 {
+    font-size: 25px;
+  }
+
+  .admin-messages-section {
+    padding: 20px;
+  }
+
+  .admin-message-top {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
