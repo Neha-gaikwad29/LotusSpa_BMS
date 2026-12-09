@@ -120,3 +120,5 @@ function Login() {
 }
 
 export default Login;
+server.servlet.session.cookie.same-site=none
+server.servlet.session.cookie.secure=true
